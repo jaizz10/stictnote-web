@@ -1,0 +1,495 @@
+/* ============================================================
+   STICK NOTE — UNIVERSAL NAVBAR
+   File: css/navbar.css
+
+   IMPORTANT:
+   - Use this same CSS on all pages
+   - No HTML changes required
+   - Transparent / glass pill navbar
+   - Desktop + mobile supported
+============================================================ */
+
+
+/* ============================================================
+   MAIN HEADER
+============================================================ */
+
+.site-header {
+    position: fixed;
+    top: 14px;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    padding: 0;
+
+    transition:
+        top 0.35s ease,
+        opacity 0.35s ease;
+}
+
+
+/* ============================================================
+   NAVBAR — SMALL TRANSPARENT PILL
+============================================================ */
+
+.site-header .navbar {
+    width: min(1180px, calc(100% - 40px));
+    min-height: 54px;
+
+    margin: 0 auto;
+    padding: 0 24px 0 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    /* Transparent blue glass */
+    background: rgba(6, 42, 80, 0.28);
+
+    /* Very subtle border */
+    border: 1px solid rgba(255, 255, 255, 0.13);
+
+    border-radius: 999px;
+
+    /* Glass effect */
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.10);
+}
+
+
+/* ============================================================
+   LOGO
+============================================================ */
+
+/* ============================================================
+   STICK NOTE LOGO
+============================================================ */
+
+.site-header .nav-logo {
+    width: 90px;
+    height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+
+    flex: 0 0 90px;
+}
+
+.site-header .nav-logo img {
+    display: block;
+
+    width: 58px !important;
+    height: 58px !important;
+
+    max-width: none !important;
+    max-height: none !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+
+    object-fit: contain;
+}
+
+.site-header .nav-logo:hover {
+    transform: translateY(-1px) scale(1.03);
+
+    filter:
+        drop-shadow(0 6px 12px rgba(0, 0, 0, 0.16));
+}
+
+
+/* ============================================================
+   DESKTOP NAV MENU
+============================================================ */
+
+.site-header .nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 32px;
+
+    margin-left: auto;
+    margin-right: 0;
+}
+
+
+/* ============================================================
+   NAVIGATION LINKS
+============================================================ */
+
+.site-header .nav-link {
+    position: relative;
+
+    display: inline-block;
+
+    padding: 7px 0;
+
+    color: rgba(255, 255, 255, 0.78);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition:
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+/* Hover */
+
+.site-header .nav-link:hover {
+    color: #ffffff;
+
+    transform: translateY(-1px);
+}
+
+
+/* Active page */
+
+.site-header .nav-link.active {
+    color: #ffd400;
+}
+
+
+/* ============================================================
+   REMOVE OLD UNDERLINE EFFECT
+============================================================ */
+
+.site-header .nav-link::after {
+    display: none;
+}
+
+
+/* ============================================================
+   LET'S TALK BUTTON
+============================================================ */
+
+/*
+   Hidden on desktop because the new design
+   uses a clean minimal navbar.
+*/
+
+.site-header .nav-talk {
+    display: none;
+}
+
+
+/* ============================================================
+   OLD TALK ARROW — KEPT FOR HTML COMPATIBILITY
+============================================================ */
+
+.site-header .nav-talk-arrow {
+    width: 36px;
+    height: 36px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(6, 42, 80, 0.12);
+
+    font-size: 16px;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* ============================================================
+   SCROLLED NAVBAR
+============================================================ */
+
+.site-header.scrolled {
+    top: 8px;
+}
+
+.site-header.scrolled .navbar {
+    background: rgba(6, 42, 80, 0.38);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.16);
+}
+
+
+/* ============================================================
+   MOBILE MENU BUTTON
+============================================================ */
+
+.site-header .menu-toggle {
+    display: none;
+
+    width: 42px;
+    height: 42px;
+
+    padding: 0;
+
+    border: 0;
+    border-radius: 50%;
+
+    background: #ffd400;
+
+    cursor: pointer;
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    flex-shrink: 0;
+}
+
+
+/* Hamburger lines */
+
+.site-header .menu-toggle span {
+    display: block;
+
+    width: 20px;
+    height: 2px;
+
+    border-radius: 10px;
+
+    background: #062a50;
+}
+
+
+/* ============================================================
+   MOBILE MENU
+============================================================ */
+
+.site-header .mobile-menu {
+    display: none;
+}
+
+
+/* ============================================================
+   TABLET
+============================================================ */
+
+@media (max-width: 1000px) {
+
+    .site-header .navbar {
+        width: calc(100% - 32px);
+
+        padding: 0 22px 0 26px;
+    }
+
+    .site-header .nav-menu {
+        gap: 24px;
+    }
+
+    .site-header .nav-link {
+        font-size: 12px;
+        letter-spacing: 1.5px;
+    }
+}
+
+
+/* ============================================================
+   MOBILE
+============================================================ */
+
+@media (max-width: 768px) {
+
+    .site-header {
+        top: 10px;
+
+        padding: 0 10px;
+    }
+
+
+    /* Mobile pill */
+
+    .site-header .navbar {
+        width: 100%;
+
+        min-height: 56px;
+
+        padding: 0 14px 0 20px;
+
+        border-radius: 999px;
+    }
+
+
+    /* Mobile logo */
+
+    .site-header .nav-logo {
+        width: 70px;
+    }
+
+
+    /* Hide desktop navigation */
+
+    .site-header .nav-menu,
+    .site-header .nav-talk {
+        display: none;
+    }
+
+
+    /* Show hamburger */
+
+    .site-header .menu-toggle {
+        display: flex;
+    }
+
+
+    /* ========================================================
+       MOBILE DROPDOWN
+    ======================================================== */
+
+    .site-header .mobile-menu {
+        position: absolute;
+
+        top: calc(100% + 8px);
+
+        left: 10px;
+        right: 10px;
+
+        display: flex;
+        flex-direction: column;
+
+        max-height: 0;
+
+        overflow: hidden;
+
+        padding: 0 20px;
+
+        background: rgba(6, 42, 80, 0.90);
+
+        border: 1px solid rgba(255, 255, 255, 0.10);
+
+        border-radius: 22px;
+
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+
+        opacity: 0;
+
+        transition:
+            max-height 0.35s ease,
+            opacity 0.25s ease,
+            padding 0.35s ease;
+    }
+
+
+    /* Open mobile menu */
+
+    .site-header .mobile-menu.open {
+        max-height: 500px;
+
+        padding: 12px 20px 20px;
+
+        opacity: 1;
+    }
+
+
+    /* ========================================================
+       MOBILE LINKS
+    ======================================================== */
+
+    .site-header .mobile-link {
+        padding: 14px 0;
+
+        border-bottom:
+            1px solid rgba(255, 255, 255, 0.10);
+
+        color:
+            rgba(255, 255, 255, 0.88);
+
+        font-size: 14px;
+
+        font-weight: 700;
+
+        letter-spacing: 0.5px;
+
+        text-decoration: none;
+
+        transition:
+            color 0.25s ease,
+            padding-left 0.25s ease;
+    }
+
+
+    .site-header .mobile-link:hover {
+        padding-left: 6px;
+
+        color: #ffd400;
+    }
+
+
+    /* Mobile Let's Talk */
+
+    .site-header .mobile-talk {
+        margin-top: 8px;
+
+        border-bottom: 0;
+
+        color: #ffd400;
+    }
+}
+
+
+/* ============================================================
+   SMALL PHONES
+============================================================ */
+
+@media (max-width: 430px) {
+
+    .site-header {
+        top: 8px;
+    }
+
+
+    .site-header .navbar {
+        width: calc(100% - 20px);
+
+        min-height: 54px;
+
+        padding: 0 12px 0 18px;
+    }
+
+
+    .site-header .nav-logo {
+        width: 66px;
+    }
+
+
+    .site-header .menu-toggle {
+        width: 40px;
+        height: 40px;
+    }
+
+
+    .site-header .menu-toggle span {
+        width: 19px;
+    }
+}

@@ -1,0 +1,206 @@
+/* ============================================================
+   STICK NOTE — THIN ATTRACTIVE FOOTER STYLESHEET
+   css/footer.css
+============================================================ */
+
+.site-footer-thin {
+    position: relative;
+    width: 100%;
+    background: #020f1f;
+    border-top: 1px solid rgba(255, 212, 0, 0.22);
+    color: #ffffff;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+.footer-thin-inner {
+    width: min(1360px, calc(100% - 60px));
+    margin: 0 auto;
+    padding: 22px 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+
+/* Brand */
+.footer-thin-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.25s ease;
+}
+
+.footer-thin-brand:hover {
+    transform: translateY(-2px);
+}
+
+.footer-thin-logo {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 2px 8px rgba(255, 212, 0, 0.3));
+}
+
+.footer-thin-brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-thin-title {
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    color: #ffd400;
+    line-height: 1.1;
+}
+
+.footer-thin-desc {
+    font-size: 10px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.55);
+    letter-spacing: 0.04em;
+}
+
+/* Nav */
+.footer-thin-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.footer-thin-nav a {
+    color: rgba(255, 255, 255, 0.78);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    transition: color 0.2s ease, transform 0.2s ease;
+    position: relative;
+    padding-bottom: 2px;
+}
+
+.footer-thin-nav a:hover {
+    color: #ffd400;
+    transform: translateY(-1px);
+}
+
+/* Social Icon Buttons */
+.footer-thin-socials {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-icon-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.28s ease;
+    box-sizing: border-box;
+}
+
+.social-icon-btn svg {
+    width: 17px;
+    height: 17px;
+    display: block;
+    transition: transform 0.28s ease;
+}
+
+.social-icon-btn:hover {
+    transform: translateY(-3px);
+}
+
+.social-icon-btn.whatsapp-btn:hover {
+    background: #25d366;
+    border-color: #25d366;
+    color: #ffffff;
+    box-shadow: 0 6px 16px rgba(37, 211, 102, 0.35);
+}
+
+.social-icon-btn.insta-btn:hover {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    border-color: transparent;
+    color: #ffffff;
+    box-shadow: 0 6px 16px rgba(225, 48, 108, 0.35);
+}
+
+.social-icon-btn.facebook-btn:hover {
+    background: #1877f2;
+    border-color: #1877f2;
+    color: #ffffff;
+    box-shadow: 0 6px 16px rgba(24, 119, 242, 0.35);
+}
+
+.social-icon-btn.linkedin-btn:hover {
+    background: #0077b5;
+    border-color: #0077b5;
+    color: #ffffff;
+    box-shadow: 0 6px 16px rgba(0, 119, 181, 0.35);
+}
+
+.social-icon-btn.maps-btn:hover {
+    background: #ea4335;
+    border-color: #ea4335;
+    color: #ffffff;
+    box-shadow: 0 6px 16px rgba(234, 67, 53, 0.35);
+}
+
+.social-icon-btn:hover svg {
+    transform: scale(1.12);
+}
+
+/* Thin Bottom Bar */
+.footer-thin-bar {
+    width: min(1360px, calc(100% - 60px));
+    margin: 0 auto;
+    padding: 12px 0 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.45);
+    letter-spacing: 0.05em;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-thin-highlight {
+    color: #ffd400;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .footer-thin-inner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 18px;
+        padding: 20px 0 15px;
+    }
+    .footer-thin-nav {
+        gap: 20px;
+    }
+    .footer-thin-bar {
+        flex-direction: column;
+        text-align: center;
+        gap: 6px;
+    }
+}
